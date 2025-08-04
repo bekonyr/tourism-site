@@ -1,0 +1,255 @@
+// Түстөр
+$primary-color: #1e88e5;
+$secondary-color: #e0f7fa;
+$text-color: #222;
+$bg-color: #fdfdfd;
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: $bg-color;
+  color: $text-color;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.main-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: $primary-color;
+  color: white;
+  padding: 1rem 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+
+      li a {
+        color: white;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 0.5rem 0.8rem;
+        border-radius: 5px;
+        transition: 0.3s;
+
+        &:hover {
+          background: rgba(255, 255, 255, 0.2);
+        }
+      }
+    }
+  }
+}
+
+
+.hero {
+  height: 90vh;
+  background: url("https://cdn.profi.travel/uploads/CKEditor/67e697bb97f1e073314883.jpg") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center; position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+
+    h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      background: $primary-color;
+      padding: 0.8rem 1.5rem;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: 0.3s ease;
+
+      &:hover {
+        background: darken($primary-color, 10%);
+      }
+    }
+  }
+}
+
+
+.about-section {
+  padding: 4rem 1rem;
+  background: #fafafa;
+
+  h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: $primary-color;
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    max-width: 800px;
+  }
+}
+
+.lang-switcher {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: 2rem;
+
+  .lang {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 0.3rem 0.7rem;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    transition: background 0.3s;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    &.active {
+      background: white;
+      color: $primary-color;
+    }
+  }
+}
+
+.destinations {
+  padding: 4rem 1rem;
+  background: #f5f5f5;
+
+  h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: $primary-color;
+  }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+
+  .card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    img {
+  //     width: 100%;
+  height: auto;
+  object-fit: contain; // Мурун cover болсо керек
+  // border-bottom: 1px solid #ccc;
+  // max-height: 250px;
+  width: 50%;
+  // object-fit: cover;
+    }
+
+    h3 {
+      font-size: 1.4rem;
+      margin: 1rem 0;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-bottom: 1rem;
+      padding: 0.6rem 1.2rem;
+      background: $primary-color;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+
+      &:hover {
+        background: darken($primary-color, 10%);
+      }
+    }
+  }
+}
+
+
+footer {
+  text-align: center;
+  padding: 2rem 0;
+  background: #eee;
+}
+
+
+
+
+
+
+
+
+.burger-menu {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: white;
+  margin-left: auto;
+}
+
+@media (max-width: 768px) {
+  .burger-menu {
+    display: block;
+  }
+
+  .mobile-nav {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    flex-direction: column;
+    background: #0077cc;
+    padding: 1rem;
+    border-radius: 10px;
+    z-index: 100;
+  }
+
+  .mobile-nav.active {
+    display: flex;
+  }
+}
