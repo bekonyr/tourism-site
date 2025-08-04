@@ -1,27 +1,19 @@
-function toggleMenu(event) {
-  event.stopPropagation();
-  const nav = document.getElementById('nav');
-  nav.classList.toggle('active');
-
-  if (nav.classList.contains('active')) {
-    document.addEventListener('click', closeMenuOutside);
-  } else {
-    document.removeEventListener('click', closeMenuOutside);
-  }
-}
-
-function closeMenuOutside(e) {
-  const nav = document.getElementById('nav');
-  const burger = document.querySelector('.burger-menu');
-  if (!nav.contains(e.target) && !burger.contains(e.target)) {
-    nav.classList.remove('active');
-    document.removeEventListener('click', closeMenuOutside);
-  }
-}
-
 document.addEventListener('DOMContentLoaded', () => {
-  document.querySelector('.burger-menu').addEventListener('click', toggleMenu);
+  const burgerBtn = document.getElementById('burger-btn');
+  const menuList = document.getElementById('menu-list');
+
+  burgerBtn.addEventListener('click', () => {
+    menuList.classList.toggle('active');
+  });
+
+  // Бош жерди басса меню жабылат
+  document.addEventListener('click', (e) => {
+    if (!menuList.contains(e.target) && !burgerBtn.contains(e.target)) {
+      menuList.classList.remove('active');
+    }
+  });
 });
+
 
 // 🌐 Тил которуу
 const translations = {
