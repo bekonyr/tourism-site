@@ -1,0 +1,65 @@
+.header {
+  background: $main-color;
+  color: $white;
+  padding: 1rem 0;
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+
+  .main-nav {
+    a {
+      color: $white;
+      margin-left: 1rem;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      display: none;
+    }
+  }
+
+  .burger-menu {
+    position: relative;
+
+    .burger-btn {
+      background: none;
+      color: $white;
+      font-size: 1.8rem;
+      border: none;
+      cursor: pointer;
+    }
+
+    .burger-content {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 2.5rem;
+      right: 0;
+      background: $main-color;
+      padding: 1rem;
+      border-radius: $radius;
+      z-index: 1000;
+
+      a {
+        color: $white;
+        text-decoration: none;
+        padding: 0.5rem 0;
+        white-space: nowrap;
+      }
+
+      &.active {
+        display: flex;
+      }
+    }
+  }
+}

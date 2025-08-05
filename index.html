@@ -1,63 +1,82 @@
 <!DOCTYPE html>
 <html lang="ky">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Кыргызстан Туризми</title>
-  <link rel="stylesheet" href="main.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КыргызТуризм</title>
+  <!-- <link rel="stylesheet" href="scss\style.scss"> -->
+  <link rel="stylesheet" href="scss\style.css">
+
 </head>
 <body>
-  <header class="main-header">
+
+  <!-- 🟦 ХЕДЕР -->
+  <header class="header">
     <div class="container">
-      <h1 id="site-title">🇰🇬 Кыргызстан Туризми</h1>
-      <nav>
+      <div class="logo">КыргызТур</div>
 
-        <div class="menu">
-    <input type="checkbox" id="burger-checkbox" class="burger-checkbox">
-    <label for="burger-checkbox" class="burger"></label>
-    <ul class="menu-list">
-        <li><a href="index.html" class="menu-item">Башкы бет</a><li>
-        <li><a href="pages/about.html" class="menu-item">Кыргызстан жөнүндө</a><li>
-        <li><a href="pages/destinations.html" class="menu-item">Кооз жерлер</a><li>
-        <li><a href="#" class="menu-item">Байланыш</a><li>
-    </ul>
-</div>
-
-
-<!-- ..... -->
-        <ul class="nav-links mobile-nav" id="nav">
-          <li><a href="index.html" data-i18n="home">Башкы бет</a></li>
-          <li><a href="pages/about.html" data-i18n="about">Кыргызстан жөнүндө</a></li>
-          <li><a href="pages/destinations.html" data-i18n="places">Кооз жерлер</a></li>
-          <li><a href="index.html" data-i18n="contact">Байланыш</a></li>
-        </ul>
-        <div class="lang-switcher">
-          <a href="#" class="lang active" onclick="setLanguage('ky')">KG</a>
-          <a href="#" class="lang" onclick="setLanguage('ru')">RU</a>
-          <a href="#" class="lang" onclick="setLanguage('en')">EN</a>
-
-          <!-- ....... -->
-        </div>
+      <!-- Ортоңку навигация -->
+      <nav class="main-nav">
+        <a href="#">Башкы</a>
+        <a href="#">Кыргызстан</a>
+        <a href="#">Кооз Жерлер</a>
+        <a href="#">Байланыш</a>
       </nav>
+
+      <!-- 🟩 Бургер меню (ар дайым көрүнөт) -->
+      <div class="burger-menu">
+        <button class="burger-btn" id="burger">&#9776;</button>
+        <div class="burger-content" id="burger-content">
+          <a href="#">🌐 Тилди тандоо</a>
+          <a href="#">🔐 Кирүү</a>
+          <a href="#">📝 Катталуу</a>
+          <a href="#">Башкы</a>
+          <a href="#">Кыргызстан</a>
+          <a href="#">Кооз Жерлер</a>
+          <a href="#">Байланыш</a>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-content">
-        <h2 data-i18n="hero-title">Кыргызстан — Жаратылыш керемети</h2>
-        <p data-i18n="hero-text">Көркөм тоолор, тунук көлдөр, бай маданият менен тааныш!</p>
-        <a href="#" class="btn" data-i18n="start-tour">Саякатты башта</a>
-      </div>
-    </section>
-  </main>
+  <!-- 🟨 HERO БӨЛҮК -->
+ <main class="hero">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h1>Кыргызстан — Борбор Азиянын жүрөгү</h1>
+      <p class="subtitle">
+        Кар баскан тоолор, тунук көлдөр, элинин меймандостугу менен белгилүү жаратылыш керемети.
+      </p>
 
-  <footer>
+      <div class="features">
+        <div class="feature">
+          <h3>🏔 Тоолор</h3>
+          <p>Теңир-Тоодогу укмуштуудай бийик чокулар</p>
+        </div>
+        <div class="feature">
+          <h3>🏕 Жайлоолор</h3>
+          <p>Көчмөндөрдүн маданияты менен жашап көрүңүз</p>
+        </div>
+        <div class="feature">
+          <h3>🏞 Көлдөр</h3>
+          <p>Ысык-Көл — дүйнөдөгү эң ири тоо көлдөрүнүн бири</p>
+        </div>
+      </div>
+
+      <a href="#" class="btn">Саякатты башта!</a>
+    </div>
+  </div>
+</main>
+
+
+  <!-- 🟥 FOOTER -->
+  <footer class="footer">
     <div class="container">
-      <p>&copy; 2025 <span data-i18n="footer">Кыргызстан Туризми</span></p>
+      <p>&copy; 2025 КыргызТур. Бардык укуктар корголгон.</p>
+      <p>Биз менен байланыш: info@kyrgyztour.kg | +996 222 273 333</p>
     </div>
   </footer>
 
-  <script src="assets/script.js"></script>
+  <script src="JS/main.js" defer></script>
 </body>
 </html>
