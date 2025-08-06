@@ -5,3 +5,74 @@ $white: #fff;
 $radius: 5px;
 
 $font-stack: 'Segoe UI', sans-serif;
+
+// scss/_variables.scss
+$menu-width: 250px;
+$menu-bg: #0077cc;
+$menu-text: white;
+
+
+
+
+
+
+// 🎨 Негизги палитра
+
+$primary-color: #006699;     // көк-асман — тынчтык, көл
+$secondary-color: #ffb300;   // саргыч — күн, жандуулук
+$accent-color: #31c48d;      // жашыл — жаратылыш
+$text-color: #222;
+
+
+// ⚫ Нейтралдуу түстөр
+$text-color: #222;
+$text-light: #eee;
+$white: #fff;
+$black: #000;
+
+
+$text-light: #eee;
+$white: #fff;
+$black: #000;
+$bg-dark: #1c1c1c;
+$bg-light: #f7f9fc;
+$radius: 12px;
+$transition: all 0.3s ease;
+
+
+$bg-light: #f9f9f9;
+$bg-dark: #1c1c1c;
+
+// 🎯 UI элементтер үчүн
+$danger-color: #e74c3c;
+$success-color: #2ecc71;
+
+// 🖋️ ШРИФТТЕР
+$font-main: 'Segoe UI', sans-serif;
+$font-heading: 'Montserrat', sans-serif;
+
+// 📐 ӨЛЧӨМДӨР
+$container-width: 1200px;
+$border-radius: 6px;
+$menu-width: 250px;
+$gap: 1rem;
+
+// ⏱ ТРАНЗИЦИЯЛАР
+$transition: all 0.3s ease;
+
+// 📱 BREAKPOINT'тер (Адаптив)
+$mobile: 768px;
+$tablet: 992px;
+$desktop: 1200px;
+
+
+
+// ...............................
+
+
+
+
+// 📐 Дизайн үчүн кошумча
+$border-radius: 6px;
+$transition: all 0.3s ease;
+

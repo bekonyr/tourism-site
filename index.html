@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>КыргызТуризм</title>
   <!-- <link rel="stylesheet" href="scss\style.scss"> -->
-  <link rel="stylesheet" href="scss\style.css">
+  <link rel="stylesheet" href="static\css\style.css">
 
 </head>
 <body>
-
+ <div class="container">
   <!-- 🟦 ХЕДЕР -->
   <header class="header">
-    <div class="container">
-      <div class="logo">КыргызТур</div>
+   <div class="container">
+      <div class="logo">Саякат 360°</div>
 
       <!-- Ортоңку навигация -->
       <nav class="main-nav">
@@ -23,50 +23,84 @@
         <a href="#">Байланыш</a>
       </nav>
 
+ <!-- тил тандоо -->
+<div class="language-selector">
+  <button id="lang-btn" class="lang-btn" aria-label="Тилди тандоо">🌐</button>
+  <ul id="lang-menu" class="lang-menu">
+    <li><a href="#">🇰🇬 Кыргызча</a></li>
+    <li><a href="#">🇷🇺 Русский</a></li>
+    <li><a href="#">en English</a></li>
+  </ul>
+</div>
+
+
       <!-- 🟩 Бургер меню (ар дайым көрүнөт) -->
-      <div class="burger-menu">
-        <button class="burger-btn" id="burger">&#9776;</button>
-        <div class="burger-content" id="burger-content">
-          <a href="#">🌐 Тилди тандоо</a>
-          <a href="#">🔐 Кирүү</a>
-          <a href="#">📝 Катталуу</a>
-          <a href="#">Башкы</a>
-          <a href="#">Кыргызстан</a>
-          <a href="#">Кооз Жерлер</a>
-          <a href="#">Байланыш</a>
-        </div>
-      </div>
-    </div>
+<div class="burger-menu">
+  <button class="burger-btn" id="burger-btn" aria-label="Меню">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="burger-content" id="burger-content">
+  
+    <a href="#">Башкы</a>
+    <a href="#">Кыргызстан</a>
+    <a href="#">Кооз Жерлер</a>
+    <a href="#">Байланыш</a>
+  </nav>
+
+  <!-- Жабуу үчүн фон -->
+  <div class="overlay" id="overlay"></div>
+</div>
+
+
+  </div>
   </header>
 
   <!-- 🟨 HERO БӨЛҮК -->
- <main class="hero">
+<section class="hero">
   <div class="hero-overlay">
-    <div class="hero-content">
-      <h1>Кыргызстан — Борбор Азиянын жүрөгү</h1>
-      <p class="subtitle">
-        Кар баскан тоолор, тунук көлдөр, элинин меймандостугу менен белгилүү жаратылыш керемети.
+    <div class="hero-content container">
+      <h1>Кыргызстан — жаратылыштын жүрөгү</h1>
+      <p class="hero-subtitle">
+        Тоо менен көл, көчмөн маданият менен меймандостук бириккен өлкөгө кош келиңиз.
       </p>
+      <a href="#about" class="hero-btn">Саякатты башта!</a>
 
-      <div class="features">
-        <div class="feature">
-          <h3>🏔 Тоолор</h3>
-          <p>Теңир-Тоодогу укмуштуудай бийик чокулар</p>
-        </div>
-        <div class="feature">
-          <h3>🏕 Жайлоолор</h3>
-          <p>Көчмөндөрдүн маданияты менен жашап көрүңүз</p>
-        </div>
-        <div class="feature">
-          <h3>🏞 Көлдөр</h3>
-          <p>Ысык-Көл — дүйнөдөгү эң ири тоо көлдөрүнүн бири</p>
-        </div>
+
+      <div class="hero-tags">
+        <!-- <span class="tag">🏔 Теңир-Тоо</span> -->
+        <!-- <span class="tag">🏕 Жайлоо турлары</span> -->
+        <!-- <span class="tag">🏞 Ысык-Көл</span> -->
       </div>
-
-      <a href="#" class="btn">Саякатты башта!</a>
     </div>
   </div>
-</main>
+</section>
+
+
+<!-- Кыргызстан жонундо -->
+<section id="about" class="about">
+  <div class="container about-content">
+    <div class="about-text">
+      <h2>Кыргызстан — жаратылыш менен кооздуктун мекени</h2>
+      <p>
+        Борбор Азиянын жүрөгүндө жайгашкан. Кыргызстан — тоолору, тунук көлдөрү жана көчмөн маданияты менен дүйнөнү суктандырат.
+        Ысык-Көл сыяктуу керемет көлдөр, Теңир-Тоо сыяктуу асман тиреген чокулар, жана элинин меймандостугу ар бир коноктун жүрөгүн багынтат.
+      </p>
+      <ul class="highlights">
+        <li>⛰ 94% аймагы тоолуу</li>
+        <li>🌊 Ысык-Көл — дүйнөдөгү эң чоң тоо көлдөрүнүн бири</li>
+        <li> Жашыл жаратылыш — табигый кооздук</li>
+      </ul>
+    </div>
+    <div class="about-image">
+      <img src="static\img\img-too.jpg" alt="Кыргызстан" />
+    </div>
+  </div>
+</section>
+
+
 
 
   <!-- 🟥 FOOTER -->
@@ -77,6 +111,8 @@
     </div>
   </footer>
 
-  <script src="JS/main.js" defer></script>
+  <script src="static\js\main.js" defer></script>
+  <!-- <script src="js/menu.js" defer></script> -->
+  </div>
 </body>
 </html>

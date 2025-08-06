@@ -1,4 +1,26 @@
 @import 'variables';
 @import 'header';
-@import 'hero';
 @import 'footer';
+@import 'page-one.scss';
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8f8f8;
+  color: #333;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+ 
+
